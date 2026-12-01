@@ -2386,7 +2386,7 @@ document.addEventListener(
 
 /* =========================
    DARK / LIGHT THEME
-========================= */
+========================== */
 
 const root =
     document.documentElement;
